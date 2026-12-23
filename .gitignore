@@ -12,3 +12,6 @@ modern.jsonp
 resources/sass/.sass-cache/
 resources/.arch-internal-preview.css
 .arch-internal-preview.css
+
+# Copias de seguridad que hacen make undo y make solve
+.intentos/
